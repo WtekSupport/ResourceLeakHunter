@@ -1,0 +1,23 @@
+# .NET build artifacts
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+
+# Runtime user data & reports
+history.gz
+history.gz.tmp
+history.jsonl
+history.jsonl.tmp
+settings.json
+leakhunter_report.html
+leakhunter_report.json
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
